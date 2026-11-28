@@ -664,7 +664,8 @@
           "href": "https://doi.org/10.7910/DVN/DBWQU8",
           "views": [
             "research",
-            "detail"
+            "detail",
+            "code-data"
           ]
         }
       ],
@@ -748,7 +749,8 @@
           "href": "https://zenodo.org/records/5598429",
           "views": [
             "research",
-            "detail"
+            "detail",
+            "code-data"
           ]
         },
         {
@@ -931,7 +933,8 @@
           "href": "https://www.barthobijn.net/replication/brexit/",
           "views": [
             "research",
-            "detail"
+            "detail",
+            "code-data"
           ]
         }
       ],
@@ -960,7 +963,12 @@
         "inflation",
         "competition"
       ],
-      "featured": false
+      "featured": false,
+      "code_data_credit": {
+        "name": "Bart Hobijn",
+        "href": "https://www.barthobijn.net/replication/brexit/"
+      },
+      "code_data_note": "Python and Stata. Full download is 8.5 GB."
     },
     {
       "id": "de-leveraging-or-de-risking-how-banks-cope-with-loss",
@@ -1016,7 +1024,8 @@
           "href": "https://red-files-public.s3.amazonaws.com/codes/19/19-100/Code_Drop_Final.zip",
           "views": [
             "research",
-            "detail"
+            "detail",
+            "code-data"
           ]
         }
       ],
@@ -1044,7 +1053,8 @@
       "topics": [
         "finance"
       ],
-      "featured": false
+      "featured": false,
+      "code_data_note": "Stata code. Restricted supervisory data are not included; some code is redacted."
     },
     {
       "id": "administration-above-administrators-the-changing-technology-of-health-care-management",
@@ -1099,7 +1109,8 @@
           "href": "https://doi.org/10.3886/E117801V1",
           "views": [
             "research",
-            "detail"
+            "detail",
+            "code-data"
           ]
         }
       ],
@@ -1465,7 +1476,8 @@
           "href": "https://doi.org/10.7910/DVN/29522",
           "views": [
             "research",
-            "detail"
+            "detail",
+            "code-data"
           ]
         }
       ],

@@ -1668,6 +1668,13 @@ html:not(.js) .research-topics {
 .data-main .data-list {
   gap:0;
 }
+.replication-section {
+  margin-top:28px;
+}
+.replication-section>h2 {
+  margin-bottom:18px;
+  font-size:1.35rem;
+}
 .data-main .data-item {
   padding:18px 0;
   gap:28px;
