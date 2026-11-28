@@ -1347,8 +1347,14 @@ body:has(> .research-main) > .site-header,body:has(> .letters-main) > .site-head
 .hero-copy {
   max-width:940px;
 }
+.home-affiliation {
+  display:inline-block;
+  max-width:100%;
+  vertical-align:top;
+}
 .home-introduction {
-  max-width:72ch;
+  max-width:88ch;
+  text-wrap:pretty;
   margin:0 0 8px;
   font-size:1rem;
   line-height:1.55;
