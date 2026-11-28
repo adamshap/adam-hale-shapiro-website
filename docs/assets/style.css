@@ -1352,6 +1352,11 @@ body:has(> .research-main) > .site-header,body:has(> .letters-main) > .site-head
   max-width:100%;
   vertical-align:top;
 }
+@media (max-width:650px) {
+  .home-affiliation {
+    display:inline;
+  }
+}
 .home-introduction {
   max-width:88ch;
   text-wrap:pretty;
