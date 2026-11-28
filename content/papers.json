@@ -658,6 +658,14 @@
             "research",
             "detail"
           ]
+        },
+        {
+          "label": "Code & data",
+          "href": "https://doi.org/10.7910/DVN/DBWQU8",
+          "views": [
+            "research",
+            "detail"
+          ]
         }
       ],
       "figure": {
@@ -917,6 +925,14 @@
             "research",
             "detail"
           ]
+        },
+        {
+          "label": "Code & data",
+          "href": "https://www.barthobijn.net/replication/brexit/",
+          "views": [
+            "research",
+            "detail"
+          ]
         }
       ],
       "figure": {
@@ -994,6 +1010,14 @@
             "research",
             "detail"
           ]
+        },
+        {
+          "label": "Code",
+          "href": "https://red-files-public.s3.amazonaws.com/codes/19/19-100/Code_Drop_Final.zip",
+          "views": [
+            "research",
+            "detail"
+          ]
         }
       ],
       "figure": {
@@ -1067,6 +1091,14 @@
           "label": "AEA Page",
           "href": "https://www.aeaweb.org/articles?id=10.1257/pandp.20201031",
           "views": [
+            "detail"
+          ]
+        },
+        {
+          "label": "Code & data",
+          "href": "https://doi.org/10.3886/E117801V1",
+          "views": [
+            "research",
             "detail"
           ]
         }
@@ -1423,6 +1455,14 @@
         {
           "label": "PDF",
           "href": "/_files/ugd/5f94f7_602f4ddc0b4f4502a74ac420091f7d46.pdf",
+          "views": [
+            "research",
+            "detail"
+          ]
+        },
+        {
+          "label": "Code & data",
+          "href": "https://doi.org/10.7910/DVN/29522",
           "views": [
             "research",
             "detail"
