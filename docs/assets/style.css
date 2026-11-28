@@ -1349,15 +1349,18 @@ body:has(> .research-main) > .site-header,body:has(> .letters-main) > .site-head
 }
 .home-affiliation {
   display:inline-block;
+  font:inherit;
   max-width:100%;
   vertical-align:top;
 }
-@media (max-width:650px) {
+@media (max-width:1000px) {
   .home-affiliation {
     display:inline;
   }
 }
 .home-introduction {
+  -webkit-text-size-adjust:100%;
+  text-size-adjust:100%;
   max-width:88ch;
   text-wrap:pretty;
   margin:0 0 8px;
