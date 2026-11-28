@@ -473,7 +473,7 @@ def code_data(data):
         detail = '<div class="data-actions">' + actions + '</div>'
         if credit := paper.get('code_data_credit'):
             detail += '<p class="data-note">Replication code by ' + anchor(credit['href'], credit['name'], slug) + '.</p>'
-        if note := paper.get('code_data_note'):
+        if note := paper.get('code_data_note') or paper.get('replication_note'):
             detail += '<p class="data-note">' + escape(note) + '</p>'
         packages += '<article class="data-item"><div class="data-item-heading"><h2>' + escape(paper['match_title']) + '</h2></div><div class="data-details">' + detail + '</div></article>'
     replication = '<section class="replication-section" aria-labelledby="replication-heading"><h2 id="replication-heading">Replication packages</h2><div class="data-list">' + packages + '</div></section>' if packages else ''

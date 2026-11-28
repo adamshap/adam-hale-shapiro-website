@@ -123,6 +123,7 @@ def research_block(paper):
     return ('<section class="content-block">' + title + ('<p>with ' + byline + '</p>' if byline else '')
             + '<p>' + venue(paper) + ' &middot; ' + escape(date_text(paper)) + '</p>'
             + ('<p>' + escape(status) + '</p>' if status else '')
+            + ('<p>' + escape(paper['replication_note']) + '</p>' if paper.get('replication_note') else '')
             + resources(paper, 'research') + paper.get('coverage_html', '') + '</section>')
 
 
@@ -132,6 +133,7 @@ def detail_page(paper):
               '<section class="content-block"><p>' + authors(paper) + '</p>'
               + ('<p>' + venue(paper, detailed=True) + '</p>' if paper.get('detail_show_venue', True) else '')
               + '<p>' + escape(date_text(paper)) + '</p>' + ('<p>' + escape(status) + '</p>' if status else '')
+              + ('<p>' + escape(paper['replication_note']) + '</p>' if paper.get('replication_note') else '')
               + resources(paper, 'detail') + (paper.get('coverage_html', '') if paper.get('detail_coverage') else '') + '</section>']
     if paper.get('abstract_html'):
         blocks += ['<section class="content-block"><h2>Abstract</h2></section>',

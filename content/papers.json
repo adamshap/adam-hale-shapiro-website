@@ -660,7 +660,7 @@
           ]
         },
         {
-          "label": "Code & data",
+          "label": "Replication code",
           "href": "https://doi.org/10.7910/DVN/DBWQU8",
           "views": [
             "research",
@@ -693,7 +693,8 @@
       "topics": [
         "health"
       ],
-      "featured": false
+      "featured": false,
+      "replication_note": "Proprietary data are not included."
     },
     {
       "id": "taking-the-fed-at-its-word-a-new-approach-to-estimating-central-bank-objectives-using-text-analysis",
