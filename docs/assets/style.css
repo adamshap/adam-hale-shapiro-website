@@ -756,7 +756,7 @@ body:has(> .research-main) > .site-header,body:has(> .letters-main) > .site-head
   height:180px;
   object-fit:cover;
   object-position:center;
-  opacity:.35;
+  opacity:.65;
 }
 .tree-banner::after {
   content:"";
