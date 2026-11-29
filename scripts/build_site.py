@@ -13,7 +13,7 @@ from paper_data import load_site, load_papers, research_assets
 ROOT = Path(__file__).resolve().parents[1]
 DOCS = ROOT / 'docs'
 VOID = {'br', 'hr', 'img', 'meta', 'link', 'input', 'source', 'wbr'}
-CV = 'https://www.frbsf.org/wp-content/uploads/CV-Shapiro.pdf'
+CV = '/CV-Shapiro.pdf'
 GOATCOUNTER = 'https://adam-hale-shapiro.goatcounter.com/count'
 SITE_URL = 'https://adam-hale-shapiro.com'
 CITATIONS = load_citations()
@@ -284,7 +284,7 @@ def navigation(slug):
     for url, label in items:
         selected = active.rstrip('/') == url.rstrip('/')
         links += '<a' + (' aria-current="page"' if selected and active == slug else ' aria-current="true"' if selected else '') + ' href="' + relative(url, slug) + '">' + label + '</a>'
-    return '''<header class="site-header"><div class="header-inner">''' + anchor('/', 'Adam Hale Shapiro', slug, 'brand') + '''<button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span>Menu</span><svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><path d="M3 6h14M3 10h14M3 14h14"/></svg></button><nav id="site-nav" aria-label="Main navigation">''' + links + anchor(CV, 'CV', slug, 'nav-cv') + '</nav></div></header>'
+    return '''<header class="site-header"><div class="header-inner">''' + anchor('/', 'Adam Hale Shapiro', slug, 'brand') + '''<button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span>Menu</span><svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><path d="M3 6h14M3 10h14M3 14h14"/></svg></button><nav id="site-nav" aria-label="Main navigation">''' + links + anchor(asset_href(CV, slug), 'CV', slug, 'nav-cv') + '</nav></div></header>'
 
 def footer(slug):
     affiliation = 'Vice President &middot; Federal Reserve Bank of San Francisco'

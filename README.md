@@ -56,6 +56,9 @@ outside the published `docs/` directory.
 Paper information is maintained in `content/papers.json`; `content/site.json`
 holds the remaining static page content. The shared HTML layouts are in
 `scripts/build_site.py`, with paper view models in `scripts/paper_data.py`.
+The reviewed CV is hosted at `docs/CV-Shapiro.pdf`. Replace that file and rebuild
+to update the CV throughout the site. Navigation links automatically include the
+PDF's content hash so a new version gets a fresh URL for browser caches.
 Edit the source content or layout and regenerate the pages:
 
 ```powershell
