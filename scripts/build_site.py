@@ -437,7 +437,7 @@ def code_data(data):
             groups[-1].append(p)
     inflation_url = 'https://adamshap.github.io/pce-inflation-dashboard/'
     inflation_actions = anchor(inflation_url, 'Open dashboard', slug, 'data-action primary-action') + anchor(inflation_url + 'inflation.xlsx', 'All data (Excel)', slug, 'data-action').replace('<a ', '<a data-dashboard-download ', 1)
-    inflation_item = '<article class="data-item dashboard-item"><div class="data-item-heading"><p class="eyebrow">Interactive dashboard</p><h2>Inflation Data</h2></div><div class="data-details"><div class="data-actions">' + inflation_actions + '</div><p class="data-note">Explore inflation measures, components, and expectations.</p><p class="data-note dashboard-update" data-dashboard-manifest="' + inflation_url + 'manifest.json" hidden></p><noscript><p class="data-note">See dashboard for the latest data.</p></noscript></div></article>'
+    inflation_item = '<article class="data-item dashboard-item"><div class="data-item-heading"><p class="eyebrow">Interactive dashboard</p><h2>Inflation Dashboard</h2></div><div class="data-details"><div class="data-actions">' + inflation_actions + '</div><p class="data-note">Compare inflation measures and expectations across consumer, producer, and import prices.</p><p class="data-note dashboard-update" data-dashboard-manifest="' + inflation_url + 'manifest.json" hidden></p><noscript><p class="data-note">See dashboard for the latest data.</p></noscript></div></article>'
     items = ''
     for i, nodes in enumerate(groups):
         first = nodes[0]
