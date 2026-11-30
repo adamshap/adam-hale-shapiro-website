@@ -2059,3 +2059,28 @@ html:not(.js) .research-topics {
     gap:16px;
   }
 }
+/* Three dashboard previews share aligned summary and chart rows. */
+@media (min-width:1050px) {
+  .home-main .tools-grid {
+    grid-template-columns:repeat(3,minmax(0,1fr));
+    grid-template-rows:auto auto;
+    row-gap:16px;
+  }
+  .home-main .tool-feature {
+    grid-template-rows:subgrid;
+    grid-row:span 2;
+    gap:14px;
+  }
+}
+@media (min-width:651px) and (max-width:1049px) {
+  .home-main .tool-feature:first-child {
+    grid-column:1 / -1;
+    grid-template-columns:minmax(0,1fr) minmax(0,1fr);
+    align-items:center;
+  }
+}
+@media (max-width:650px) {
+  .home-main .tools-grid {
+    gap:14px;
+  }
+}

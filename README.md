@@ -7,6 +7,12 @@ abstracts, dashboards, and downloadable research assets.
 
 ## Sharing previews and link monitoring
 
+The homepage includes Inflation Data alongside ISMI and Supply & Demand, with
+aligned desktop previews and text-only dashboard cards on mobile. The Inflation
+Data entry on Code & Data links to the dashboard and full Excel download. Its
+freshness label reads the public dashboard manifest automatically and versions
+the download link so newly published data are fetched.
+
 Every generated page includes its own canonical URL and Open Graph title,
 description, and image, plus equivalent Twitter card tags. The shared
 1200 × 630 JPEG is `docs/assets/social-preview.jpg`, using the existing trees

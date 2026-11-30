@@ -70,6 +70,22 @@ const monthFormat = new Intl.DateTimeFormat('en-US', { month: 'long', year: 'num
 const updatedFormat = new Intl.DateTimeFormat('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
 async function updateDashboardFreshness(note) {
   try {
+    if (note.dataset.dashboardManifest) {
+      const response = await fetch(note.dataset.dashboardManifest, { cache: 'no-store' });
+      if (!response.ok) throw new Error('Dashboard status unavailable');
+      const status = await response.json();
+      const month = status.latest_month || status.bea_through;
+      if (!/^\d{4}-(0[1-9]|1[0-2])$/.test(month)) throw new Error('Invalid dashboard month');
+      note.textContent = 'Latest data through ' + monthFormat.format(new Date(month + '-01T12:00:00Z'));
+      const download = note.closest('.data-item').querySelector('[data-dashboard-download]');
+      if (download && /^[a-f0-9]+$/.test(status.version || '')) {
+        const url = new URL(download.href);
+        url.searchParams.set('v', status.version);
+        download.href = url.href;
+      }
+      note.hidden = false;
+      return;
+    }
     const response = await fetch(note.dataset.dashboardUpdated, { cache: 'no-cache' });
     if (!response.ok) throw new Error('Dashboard data unavailable');
     const csv = await response.text();
@@ -96,7 +112,7 @@ async function updateDashboardFreshness(note) {
     note.hidden = false;
   }
 }
-document.querySelectorAll('[data-dashboard-updated]').forEach(updateDashboardFreshness);
+document.querySelectorAll('[data-dashboard-updated], [data-dashboard-manifest]').forEach(updateDashboardFreshness);
 
 // Keep citations readable without JavaScript; copying always starts with a tap.
 for (const button of document.querySelectorAll('[data-copy-citation]')) {
