@@ -1487,10 +1487,10 @@ body:has(> .research-main) > .site-header,body:has(> .letters-main) > .site-head
   gap:16px;
   text-decoration:none;
   color:var(--ink);
-  border:1px solid var(--line);
+  border:0;
   padding:18px;
   background:#fff;
-  transition:border-color .15s,background .15s;
+  transition:background .15s;
 }
 .home-main .tool-feature h3 {
   margin:0 0 7px;
@@ -1518,7 +1518,6 @@ body:has(> .research-main) > .site-header,body:has(> .letters-main) > .site-head
   object-fit:contain;
 }
 .home-main .tool-feature:hover {
-  border-color:#b7c1c6;
   background:#f6f8f8;
 }
 .home-main .tool-feature:hover h3 {
