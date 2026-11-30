@@ -8,8 +8,11 @@ abstracts, dashboards, and downloadable research assets.
 ## Sharing previews and link monitoring
 
 The homepage includes Inflation Data alongside ISMI and Supply & Demand, with
-aligned desktop previews and text-only dashboard cards on mobile. The Inflation
-Data entry on Code & Data links to the dashboard and full Excel download. Its
+aligned desktop previews and text-only dashboard cards on mobile.
+All three preview assets use a common 1000 × 660 frame with matched controls,
+legend space, plot bounds and action rows. Preview framing is separate from the
+interactive dashboards' chart sizes; data, scales and colors are retained.
+The Inflation Data entry on Code & Data links to the dashboard and full Excel download. Its
 freshness label reads the public dashboard manifest automatically and versions
 the download link so newly published data are fetched.
 
