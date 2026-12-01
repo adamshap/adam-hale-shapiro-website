@@ -320,7 +320,7 @@ def home(pages):
     banner = '<div class="tree-banner"><img src="assets/forest-banner.jpg" alt="Sunlight falling on snow-covered trees" width="1600" height="440" fetchpriority="high"></div>'
     introduction = escape(text(paras[0])).replace('Federal Reserve Bank of San Francisco.', '<span class="home-affiliation">Federal Reserve Bank of San Francisco.</span>', 1)
     hero = '''<section class="hero"><div class="hero-copy"><p class="home-introduction">''' + introduction + '''</p><div class="hero-tools"><div class="profile-links">''' + social + '''</div></div></div></section>'''
-    tools = '<section class="home-section"><div class="section-header"><div><h2>Interactive Dashboards</h2></div>' + anchor('/blank-2/', 'All code & data', css='text-link all-data-link') + '</div><div class="tools-grid">' + tool_feature('Inflation Shock Momentum', 'https://adamshap.github.io/ismi-webapp/ism_webapp.html', 'Explore sustained movements in inflation shocks.', 'ismi.jpg') + tool_feature('Supply & Demand Driven Inflation', 'https://adamshap.github.io/supply-demand-webapp/supply_demand_webapp.html', 'Explore the supply and demand components of inflation.', 'supply-demand.jpg') + tool_feature('Economic Data Dashboard', 'https://adamshap.github.io/pce-inflation-dashboard/', 'Explore inflation, expectations, real activity, productivity, and sentiment.', 'inflation.jpg') + '</div></section>'
+    tools = '<section class="home-section"><div class="section-header"><div><h2>Interactive Dashboards</h2></div>' + anchor('/blank-2/', 'All code & data', css='text-link all-data-link') + '</div><div class="tools-grid">' + tool_feature('Inflation Shock Momentum', 'https://adamshap.github.io/ismi-webapp/ism_webapp.html', 'Explore sustained movements in inflation shocks.', 'ismi.jpg') + tool_feature('Supply & Demand Driven Inflation', 'https://adamshap.github.io/supply-demand-webapp/supply_demand_webapp.html', 'Explore the supply and demand components of inflation.', 'supply-demand.jpg') + tool_feature('Economic Data Dashboard', 'https://adamshap.github.io/data-dashboard/', 'Explore inflation, expectations, real activity, productivity, and sentiment.', 'inflation.jpg') + '</div></section>'
     blocks = [fragment(b) for b in pages['/research']['blocks']]
     featured = {p['href'] for p in load_papers()['papers'] if p.get('featured')}
     selected = [b for b in blocks if b.find('a') and local_path(b.find('a').attrs['href'], '/research') in featured][:2]
@@ -435,7 +435,7 @@ def code_data(data):
             groups.append([])
         if groups:
             groups[-1].append(p)
-    inflation_url = 'https://adamshap.github.io/pce-inflation-dashboard/'
+    inflation_url = 'https://adamshap.github.io/data-dashboard/'
     inflation_actions = anchor(inflation_url, 'Open dashboard', slug, 'data-action primary-action') + anchor(inflation_url + 'inflation.xlsx', 'All data (Excel)', slug, 'data-action').replace('<a ', '<a data-dashboard-download ', 1)
     inflation_item = '<article class="data-item dashboard-item"><div class="data-item-heading"><p class="eyebrow">Interactive dashboard</p><h2>Economic Data Dashboard</h2></div><div class="data-details"><div class="data-actions">' + inflation_actions + '</div><p class="data-note">Explore inflation, expectations, real activity, productivity, and sentiment.</p><p class="data-note dashboard-update" data-dashboard-manifest="' + inflation_url + 'manifest.json" hidden></p><noscript><p class="data-note">See dashboard for the latest data.</p></noscript></div></article>'
     items = ''
